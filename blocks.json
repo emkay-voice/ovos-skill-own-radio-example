@@ -25,7 +25,6 @@
    "blocks": [
     {
      "type": "emkay_station",
-     "id": "%2~14XnQ/R-K0xFaNly*",
      "x": 30,
      "y": 30,
      "fields": {
@@ -37,7 +36,6 @@
     },
     {
      "type": "emkay_station",
-     "id": "JHXM=uQGJJ3]2x7/RHgK",
      "x": 30,
      "y": 180,
      "fields": {
@@ -49,7 +47,6 @@
     },
     {
      "type": "emkay_station",
-     "id": "s3GiXTU}[4DW;K]}t`$u",
      "x": 30,
      "y": 330,
      "fields": {
