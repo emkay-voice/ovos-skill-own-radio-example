@@ -1,0 +1,65 @@
+{
+ "emkayBlocks": 1,
+ "title": "Your own radio",
+ "author": "emkay-voice",
+ "description": "Say “play Emkay Chill” and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [],
+ "skillId": "ovos-skill-own-radio-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_station",
+     "id": "(hoJ1!k$z@c$,YCYB-fa",
+     "x": 30,
+     "y": 30,
+     "fields": {
+      "NAME": "Emkay Chill",
+      "WORDS": "groove, chill, ambient beats",
+      "URL": "https://ice2.somafm.com/groovesalad-128-mp3",
+      "IMAGE": "https://somafm.com/img3/groovesalad-400.jpg"
+     }
+    },
+    {
+     "type": "emkay_station",
+     "id": "U])~W_isXm3j;*H;7Q|K",
+     "x": 30,
+     "y": 180,
+     "fields": {
+      "NAME": "Emkay Space",
+      "WORDS": "drone, ambient, space",
+      "URL": "https://ice2.somafm.com/dronezone-128-mp3",
+      "IMAGE": "https://somafm.com/img3/dronezone-400.jpg"
+     }
+    },
+    {
+     "type": "emkay_station",
+     "id": "c|3%oUkKS7:}@(-rf7bV",
+     "x": 30,
+     "y": 330,
+     "fields": {
+      "NAME": "Emkay Lounge",
+      "WORDS": "spy, lounge, jazz",
+      "URL": "https://ice2.somafm.com/secretagent-128-mp3",
+      "IMAGE": "https://somafm.com/img3/secretagent-400.jpg"
+     }
+    }
+   ]
+  }
+ }
+}
