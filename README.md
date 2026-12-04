@@ -1,4 +1,4 @@
-# Your own radio
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Your own radio
 
 Say “play Emkay Chill” and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here.
 
@@ -18,3 +18,7 @@ Install: `pip install git+https://github.com/emkay-voice/ovos-skill-own-radio-ex
 One of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=radio), or start your own from it in
 Emkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI
 ([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/radio.json)): change it there.
+
+## License
+
+Apache-2.0
