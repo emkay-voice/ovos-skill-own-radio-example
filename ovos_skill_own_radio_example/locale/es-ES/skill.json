@@ -2,5 +2,5 @@
   "name": "Your own radio",
   "description": "Say “play Emkay Chill” and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here.",
   "examples": [],
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-own-radio-example/main/icon.png"
+  "icon": "icon.svg"
 }
