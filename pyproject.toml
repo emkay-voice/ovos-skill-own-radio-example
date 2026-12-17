@@ -26,4 +26,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-own-radio-examp
 packages = ["ovos_skill_own_radio_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_own_radio_example = ["locale/**/*"]
+ovos_skill_own_radio_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
